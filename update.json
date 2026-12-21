@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.3/DC-Keyboard-1.0.3.apk",
-  "sha256": "5446a7ade1a2d37f145249f936fb1972ab49b7354a455b9ec34572d49114f9d5",
-  "notes": "DC Keyboard 1.0.3: Personal Dictionary with a 1-tap + word chip in the suggestion bar (also after undoing an autocorrect), saved words never autocorrected and ranked first in suggestions and swipe; Pok\u00e9mon language key is text-only (Pok\u00e9 Ball stays on Enter); semi-transparent Glass keyboard with Solid / Glass / Frosted presets."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.4/DC-Keyboard-1.0.4.apk",
+  "sha256": "3df0349118823c7ce4481819302650c3b633e8a2481273523538d609da52bd86",
+  "notes": "DC Keyboard 1.0.4: Show a photo thumbnail chip in the keyboard top bar for a screenshot taken in the last 3 minutes or a freshly copied image, with tap to insert and a dismiss button; allow screenshot suggestions from Setup. Tapping a clipboard history item now inserts it directly into the text field instead of only copying."
 }
