@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.5/DC-Keyboard-1.0.5.apk",
-  "sha256": "5e6e73d36a7efea2832aa7654aff6bb3b38e8eb6d0b9aba19979619af9dd3b9e",
-  "notes": "DC Keyboard 1.0.5: Personal Dictionary now saves long words and multi-word phrases (2 to 120 characters, including spaces, emails and handles). Select text in any app to get a + chip that saves it, and typing a prefix suggests saved phrases. Long + word chips are pinned first and ellipsized so they stay tappable."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.6/DC-Keyboard-1.0.6.apk",
+  "sha256": "4167e998564da2ff56679d6e170e9dad729313629423bae9c8aa4aa5f4d0fc35",
+  "notes": "DC Keyboard 1.0.6: Built-in Games & Anime autocomplete pack (499 entries, on by default, toggle in Setup) ranked after the Personal Dictionary and protected from autocorrect; keyboard always opens on the QWERTY letter layer; Import JSON and Export JSON for the Personal Dictionary in Setup."
 }
