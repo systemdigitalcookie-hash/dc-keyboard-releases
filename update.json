@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.2/DC-Keyboard-1.0.2.apk",
-  "sha256": "01c0e4cc010303ae399f8766008c4df71f658794bae8eeb0fa4fd8d2abda3733",
-  "notes": "DC Keyboard 1.0.2: Fix full-screen keyboard height expansion (draw swipe trail in dispatchDraw + onEvaluateFullscreenMode=false), fix Enter/Pok\u00e9 Ball key dispatch across WhatsApp/multi-line/search fields, add copied image clipboard history + 1-tap commitContent image paste, and add in-app Wi-Fi updater."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.3/DC-Keyboard-1.0.3.apk",
+  "sha256": "5446a7ade1a2d37f145249f936fb1972ab49b7354a455b9ec34572d49114f9d5",
+  "notes": "DC Keyboard 1.0.3: Personal Dictionary with a 1-tap + word chip in the suggestion bar (also after undoing an autocorrect), saved words never autocorrected and ranked first in suggestions and swipe; Pok\u00e9mon language key is text-only (Pok\u00e9 Ball stays on Enter); semi-transparent Glass keyboard with Solid / Glass / Frosted presets."
 }
