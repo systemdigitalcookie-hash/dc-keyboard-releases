@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.7/DC-Keyboard-1.0.7.apk",
-  "sha256": "fda5e459a2959c08a5735e721466bd40ded9a7285c41dc13076dd9c9e29485b9",
-  "notes": "DC Keyboard 1.0.7: Replace the top-bar smiley emoji button with Thomas's chibi Bulbasaur icon, with the white background removed so it stays clean on Light, Dark, Glass and Pok\u00e9mon themes."
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.9/DC-Keyboard-1.0.9.apk",
+  "sha256": "b40fa1552c5c7e52b4d3097f2866d280e4bccdb6a00a8a9041b6fda0f43d4e4e",
+  "notes": "DC Keyboard 1.0.9: Adds the Unown pastel theme. Letter keys run pink, mint and cyan from left to right, each with its Unown glyph and a tiny Latin corner label. The ! and ? keys on the symbols layer use the Unown ! and ? glyphs, and Enter shows a charcoal Pok\u00e9 Ball. Includes the 1.0.8 build and the 1.0.7 Bulbasaur emoji button."
 }
