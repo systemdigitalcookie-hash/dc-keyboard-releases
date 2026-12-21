@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.6/DC-Keyboard-1.0.6.apk",
-  "sha256": "4167e998564da2ff56679d6e170e9dad729313629423bae9c8aa4aa5f4d0fc35",
-  "notes": "DC Keyboard 1.0.6: Built-in Games & Anime autocomplete pack (499 entries, on by default, toggle in Setup) ranked after the Personal Dictionary and protected from autocorrect; keyboard always opens on the QWERTY letter layer; Import JSON and Export JSON for the Personal Dictionary in Setup."
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-keyboard-releases/releases/download/v1.0.7/DC-Keyboard-1.0.7.apk",
+  "sha256": "fda5e459a2959c08a5735e721466bd40ded9a7285c41dc13076dd9c9e29485b9",
+  "notes": "DC Keyboard 1.0.7: Replace the top-bar smiley emoji button with Thomas's chibi Bulbasaur icon, with the white background removed so it stays clean on Light, Dark, Glass and Pok\u00e9mon themes."
 }
